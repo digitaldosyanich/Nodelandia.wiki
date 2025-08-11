@@ -4,7 +4,6 @@ Welcome to the Nodelandia wiki!
 **Nodelandia** is an experimental node-based UI playground, focusing on the foundation for a flexible, Houdini-inspired node editor.
 This **0.1 Alpha** release delivers the core UX, visual styles, and node/wire interaction features, without yet implementing data-processing logic.
 
----
 
 ## ✨ Current Features
 
@@ -81,9 +80,8 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
     utils.js             // Utility functions
 
   index.js               // Entry point
-```
 
----
+```
 
 ## 🛠 Editing Guide
 
@@ -92,7 +90,7 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
 * **Add wire style** → New file in `/edges` + register in `App.jsx`.
 * **Change grid** → `<Background />` props in `App.jsx`.
 
----
+```
 
 ## 🚧 Limitations (Alpha)
 
