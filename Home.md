@@ -64,9 +64,12 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
     CustomNode.jsx       // Custom node rendering
 
   /edges
-    RoundedManhattanEdge.jsx  // Manhattan style
-    PortFilletEdge.jsx        // PortFillet style
-    RoundedConnectionLine.jsx // Connection preview
+    manhattan.js              // Manhattan path logic
+    portfillet.js              // PortFillet path logic
+    RoundedManhattanEdge.jsx  // Manhattan style component
+    PortFilletEdge.jsx        // PortFillet style component
+    RoundedConnectionLine.jsx // Bezier/rounded preview line
+    PortFilletConnectionLine.jsx // PortFillet preview line
 
   /ui
     ColorPicker.jsx      // Color selection
@@ -78,6 +81,14 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
   /graph
     constants.js         // Labels, swatches, shapes
     utils.js             // Utility functions
+
+  /app
+    useAltDuplicate.js   // Alt+Drag duplication logic
+    useClipboard.js      // Copy/Paste logic
+    useEdgeStyle.js      // Wire style state management
+    useGraphState.js     // Node/edge state management
+    useHotkeys.js        // Keyboard shortcuts
+    useSelection.js      // Selection box logic
 
   index.js               // Entry point
 
