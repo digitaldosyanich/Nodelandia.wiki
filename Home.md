@@ -90,9 +90,8 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
 * **Add wire style** → New file in `/edges` + register in `App.jsx`.
 * **Change grid** → `<Background />` props in `App.jsx`.
 
-```
 
-## 🚧 Limitations of Alpha version
+## 🚧 Limitations (Alpha)
 
 * No node execution/data logic.
 * No ghost wire for click–click creation.
@@ -101,4 +100,4 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
 * No save/load state.
 
 
-```
+
