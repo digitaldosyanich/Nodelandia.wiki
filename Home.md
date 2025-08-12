@@ -92,10 +92,13 @@ Folder navigation is tracked via a **path array**, used for rendering the breadc
 
 ```
 
-## 🚧 Limitations (Alpha)
+## 🚧 Limitations of Alpha version
 
 * No node execution/data logic.
 * No ghost wire for click–click creation.
 * No undo/redo.
 * Basic folder navigation.
 * No save/load state.
+
+
+```
